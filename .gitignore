@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Sample videos folder
+sample_videos/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Checkpoints
+*.ckpt
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Windows/OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
